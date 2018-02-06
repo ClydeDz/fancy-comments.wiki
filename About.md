@@ -22,4 +22,7 @@ While writing code in the editor, you can bring up snippets from Fancy Comments 
 ![Insert a GNU license snippet in your JavaScript file](https://raw.githubusercontent.com/ClydeDz/fancy-comments/master/docs/FancyComments.Web/images/anime/js-usecase.gif)  
 
 ### Insert summary comments for your CSharp method
-![Insert summary comments for your CSharp method](https://raw.githubusercontent.com/ClydeDz/fancy-comments/master/docs/FancyComments.Web/images/anime/csharp-usecase.gif)  
+![Insert summary comments for your CSharp method](https://raw.githubusercontent.com/ClydeDz/fancy-comments/master/docs/FancyComments.Web/images/anime/csharp-usecase.gif) 
+
+### Insert a JS Doc style comments for your JavaScript method
+![Insert a JS Doc style comments for your JavaScript method](https://raw.githubusercontent.com/ClydeDz/fancy-comments/master/docs/FancyComments.Web/images/anime/jsdoc-usecase.gif ) 
