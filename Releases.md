@@ -1,0 +1,1 @@
+Visit the [release history page on GitHub](https://github.com/ClydeDz/fancy-comments/releases) for further details.
