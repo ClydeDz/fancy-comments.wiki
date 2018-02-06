@@ -4,4 +4,4 @@ Fancy Comments is a snippet pack designed to provide you with use-case specific 
 # Where to get it?
 [Download the Fancy Comments from the Visual Studio Marketplace](http://bit.ly/fancycomments) or install directly from Visual Studio by searching for 'Fancy Comments' in the 'Extensions and Updates' window. 
 
-[![Visual Studio Marketplace](https://img.shields.io/vscode-marketplace/v/ritwickdey.LiveServer.svg)](https://marketplace.visualstudio.com/items?itemName=clydedsouza.FancyComments)
+[![Visual Studio Marketplace](https://img.shields.io/badge/visual%20studio%20marketplace-v1.0.0-blue.svg)](https://marketplace.visualstudio.com/items?itemName=clydedsouza.FancyComments)
