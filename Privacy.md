@@ -1,0 +1,3 @@
+Fancy Comments Visual Studio Extension doesn't ask or store any of your personal data. You can download and consume the product like any other apps available in the Marketplace.
+
+The Fancy Comments Website uses Google Analytics to get insights on the number of visitors but doesn't store or use your personal data. For more information on how Google Analytics works, visit their terms and conditions page here.
